@@ -23,22 +23,22 @@ class ModelManager:
     
     MODEL_CONFIG = {
         ModelTier.PRIMARY: {
-            "model": "llama-3.3-70b-versatile",
+            "model": "openai/gpt-oss-120b",
             "max_tokens": 2000,
             "temperature": 0.7
         },
         ModelTier.SECONDARY: {
-            "model": "llama-3.1-8b-instant",
+            "model": "openai/gpt-oss-20b",
             "max_tokens": 2000,
             "temperature": 0.7
         },
         ModelTier.TERTIARY: {
-            "model": "gemma2-9b-it",
+            "model": "qwen/qwen3.8-27b",
             "max_tokens": 2000,
             "temperature": 0.7
         },
         ModelTier.FALLBACK: {
-            "model": "llama-3.1-8b-instant",
+            "model": "openai/gpt-oss-20b",
             "max_tokens": 2000,
             "temperature": 0.7
         }
